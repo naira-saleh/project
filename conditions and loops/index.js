@@ -47,3 +47,15 @@ for(let i = 1;i<=n;i++)
         console.log(i)
     }
 } 
+
+let firstName1 = "naira"
+let lastName1 = "saleh"
+
+let firstName2 = "youmna"
+let lastName2 = "saleh"
+
+if(lastName1==lastName2){
+    console.log("siblings")
+}else{
+    console.log("not siblings")
+}
